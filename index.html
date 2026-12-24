@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strumpop: jam and learn guitar on iPhone</title>
+<meta name="description" content="Press Jam and a band starts playing. The notes that fit light up on the neck. A guitar app for iPhone with a new practice plan every day.">
+<meta property="og:title" content="Strumpop: jam with a band on your iPhone">
+<meta property="og:description" content="Press Jam and a band starts playing. The notes that fit light up on the neck.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bth-hub.github.io/strumpop/">
+<meta property="og:image" content="https://bth-hub.github.io/strumpop/icon.png">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<style>
+/* Home page only. The rooftop comes from the app's "Rooftop, 2 a.m." jam. */
+html { background: #171613; }
+body { overflow-x: clip; }
+.hero { position: relative; background: linear-gradient(#123f41, #1d6a66 75%); overflow: hidden; }
+.hero header, .wide, .home footer { max-width: 68rem; }
+.hero header { position: relative; z-index: 2; }
+.hero header a { color: var(--paper); }
+.sky { position: absolute; inset: 0; width: 100%; height: 100%; }
+.lights { position: relative; display: block; width: 100%; height: 84px; margin-top: .75rem; }
+.wide { margin: 0 auto; padding: 0 1.25rem; }
+.stage { position: relative; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 2rem; align-items: center; }
+.pitch { padding: 1rem 0 6rem; }
+.pitch h1 { color: var(--paper); font-size: clamp(3.2rem, 8.5vw, 6rem); line-height: .98; margin: 0 0 1.25rem; }
+.pitch .lead { max-width: 30rem; }
+.store { display: inline-block; background: var(--yellow); color: #171613; font-weight: 750; padding: .85rem 1.4rem; border-radius: 10px; text-decoration: none; }
+.note { margin: .75rem 0 0; font-size: .9375rem; }
+.phone { display: block; width: 100%; height: auto; border: 9px solid #120e0b; border-radius: 44px; outline: 2px solid #cfc8b8; background: #120e0b; }
+.stage .phone { width: min(20rem, 100%); margin: 1rem auto -9rem; }
+.shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.75rem; padding-top: 4.5rem; }
+.shots .phone { border-width: 6px; border-radius: 30px; }
+.shots h2 { font-size: 1.6rem; margin: 1.25rem 0 .4rem; }
+.shots p { margin: 0; color: var(--soft); }
+.plenty { background: var(--yellow); color: #171613; margin-top: 4.5rem; padding: 3.25rem 0; }
+.plenty h2, .price h2 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 1.5rem; }
+.plenty dl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; margin: 0 0 1.75rem; }
+.plenty dl div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.plenty dt { font-weight: 600; }
+.plenty dd { margin: 0; font: 900 clamp(2.8rem, 7vw, 4.5rem)/1 "Avenir Next Condensed", "Arial Narrow", Impact, sans-serif; }
+.plenty p { max-width: 40rem; margin: 0; }
+.price { padding-top: 4.5rem; }
+.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.plans h3 { font-size: 1.35rem; margin: 0 0 .5rem; }
+.plans .box { padding: 1.5rem; }
+.plans ul { padding-left: 1.2rem; }
+.small { color: var(--soft); margin-top: 1.25rem; max-width: 46rem; }
+@media (max-width: 860px) {
+  .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 2.5rem; }
+}
+@media (max-width: 620px) {
+  .stage { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .pitch { padding: 1rem 0 0; }
+  .stage .phone { width: min(17rem, 80%); margin: 2.25rem auto -11rem; }
+  .shots { gap: 2.25rem 1rem; }
+  .shots .phone { border-width: 4px; border-radius: 20px; }
+  .shots h2 { font-size: 1.35rem; }
+  .plenty dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .plans { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
+</head>
+<body class="home">
+<div class="hero">
+<svg class="sky" viewBox="0 0 1200 760" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<g fill="#f4eedf" opacity=".55"><circle cx="90" cy="150" r="2"/><circle cx="260" cy="250" r="1.5"/><circle cx="420" cy="130" r="2"/><circle cx="560" cy="300" r="1.5"/><circle cx="700" cy="170" r="2"/><circle cx="1010" cy="260" r="2"/><circle cx="1130" cy="150" r="1.5"/><circle cx="330" cy="400" r="1.5"/><circle cx="620" cy="430" r="2"/></g>
+<path fill="#1a5c59" d="M0 560h90v-60h110v90h80v-130h120v110h90v-70h130v90h100v-150h110v120h90v-70h120v100h60v-60h100v300H0z"/>
+<path fill="#113a3b" d="M0 650h140v-70h90v100h130v-60h110v50h150v-90h100v80h140v-50h110v70h100v-90h130v170H0z"/>
+<g fill="#e8d9a4"><path d="M645 605h12v16h-12zM680 605h12v16h-12zM680 637h12v16h-12zM1095 610h12v16h-12zM1130 610h12v16h-12zM1130 642h12v16h-12z"/></g>
+</svg>
+<header><img src="icon.png" alt=""><strong>Strumpop</strong><a href="support.html">Support</a><a href="privacy.html">Privacy</a></header>
+<svg class="lights" viewBox="0 0 1200 84" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path fill="none" stroke="#0c2627" stroke-width="3" d="M-20 0Q180 120 400 0Q600 120 800 0Q1000 120 1220 0"/><g fill="#f6dc9a"><g opacity=".2"><circle cx="80" cy="43" r="20"/><circle cx="190" cy="60" r="20"/><circle cx="300" cy="43" r="20"/><circle cx="500" cy="45" r="20"/><circle cx="600" cy="60" r="20"/><circle cx="700" cy="45" r="20"/><circle cx="900" cy="45" r="20"/><circle cx="1010" cy="60" r="20"/><circle cx="1120" cy="43" r="20"/></g><circle cx="80" cy="43" r="7"/><circle cx="190" cy="60" r="7"/><circle cx="300" cy="43" r="7"/><circle cx="500" cy="45" r="7"/><circle cx="600" cy="60" r="7"/><circle cx="700" cy="45" r="7"/><circle cx="900" cy="45" r="7"/><circle cx="1010" cy="60" r="7"/><circle cx="1120" cy="43" r="7"/></g></svg>
+<div class="wide stage">
+<div class="pitch">
+<h1>Jam with a&nbsp;band</h1>
+<p class="lead">Press Jam and a band starts playing. The notes that fit light up on the neck, so you can try a solo on your first day.</p>
+<!-- At launch: replace this span with <a class="store" href="APP STORE LINK">Get it on the App Store</a> -->
+<span class="store">Coming soon to the App Store</span>
+<p class="note">For iPhone. Use a real guitar, or play on the screen.</p>
+</div>
+<img class="phone" src="img/jam.jpg" width="660" height="1434" alt="A jam called Rooftop, 2 a.m. in Strumpop, with the notes that fit lit up on the guitar neck">
+</div>
+</div>
+<main class="wide">
+<div class="shots">
+<section><img class="phone" loading="lazy" src="img/practice.jpg" width="660" height="1434" alt="Today's practice plan"><h2>Practice, planned for you</h2><p>A new plan each day for 15, 30 or 60 minutes. Short on time? There's a five-minute one.</p></section>
+<section><img class="phone" loading="lazy" src="img/duet.jpg" width="660" height="1434" alt="The daily duet"><h2>It plays, you answer</h2><p>A new duet every day. It plays two bars, you answer, and it builds on what you played.</p></section>
+<section><img class="phone" loading="lazy" src="img/song.jpg" width="660" height="1434" alt="Learning a song in Your turn"><h2>The tune waits for you</h2><p>Learn a song one note at a time. Loop the hard bars, then play it with the band.</p></section>
+<section><img class="phone" loading="lazy" src="img/idea.jpg" width="660" height="1434" alt="An idea in the notebook, written out as tab"><h2>Hum a tune, get the tab</h2><p>Hum, play or tap an idea, and get tab with chords and a beat.</p></section>
+</div>
+</main>
+<section class="plenty"><div class="wide">
+<h2>Plenty to play</h2>
+<dl><div><dt>songs</dt><dd>1,000</dd></div><div><dt>riffs</dt><dd>1,000</dd></div><div><dt>short lessons</dt><dd>162</dd></div><div><dt>jam moods</dt><dd>19</dd></div></dl>
+<p>All the music is ours. You won't find hits from the radio here, but every piece was written to be played on a guitar, in rock, blues, jazz, country, funk, metal, fingerpicking and more.</p>
+</div></section>
+<section class="wide price">
+<h2>What's free, what's paid</h2>
+<div class="plans">
+<div class="box"><h3>Free for as long as you like</h3><ul><li>Jams with the band</li><li>Tuner and metronome</li><li>The first lessons</li><li>Your first set list and six more songs</li></ul></div>
+<div class="box"><h3>Everything else</h3><p>$2.99 a month or $19.99 a year in the US. Your first week is free if you haven't subscribed before.</p><p>If you stop, the recordings, ideas, songs and charts you made stay open to you.</p></div>
+</div>
+<p class="small">No account, no ads and no tracking. Your recordings stay on your iPhone unless you share them. A subscription renews until you cancel it, which you can do in your Apple Account settings.</p>
+</section>
+<footer><a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:strumpop.help@gmail.com">strumpop.help@gmail.com</a></footer>
+</body>
+</html>
